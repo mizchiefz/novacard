@@ -3,212 +3,200 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="dark">
+  <meta name="color-scheme" content="light">
   <meta name="robots" content="noindex, nofollow, noarchive">
-  <meta name="theme-color" content="#07080a">
+  <meta name="theme-color" content="#f8f7f1">
   <title>NOVA — Get $50 from crypto cards</title>
   <meta name="description" content="Three cards. Three chains. One $50 welcome bundle. Choose your card and claim your bonus.">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23f6c945'/%3E%3Cpath d='M9 23V9l14 14V9' fill='none' stroke='%2307080a' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="promo.css">
   <script src="assets/forged-metadata.js" defer></script>
   <script src="app.js" defer></script>
 </head>
 <body id="top">
-  <div class="promo-bar">
-    <div class="promo-bar-inner">
-      <span class="promo-dot"></span>
+  <div class="ov-topbar">
+    <div class="ov-topbar-in">
+      <span class="dot" aria-hidden="true"></span>
       <span>The <strong>$50 welcome bundle</strong> is open for a limited time.</span>
       <a href="#cards">Claim yours <span aria-hidden="true">→</span></a>
     </div>
   </div>
 
-  <header class="site-header">
-    <div class="container nav-wrap">
-      <a class="brand" href="#top" aria-label="NOVA home">
-        <span class="brand-mark" aria-hidden="true">N</span>
-        <span class="brand-word">NOVA</span>
-      </a>
-      <nav class="nav-links" aria-label="Primary">
-        <a href="#cards">Cards</a>
-        <a href="#how">How it works</a>
-        <a href="#faq">FAQ</a>
-      </nav>
-      <a class="btn small primary nav-cta" href="#cards">Claim $50</a>
-    </div>
+  <header class="ov-header">
+    <a class="ov-brand" href="#top" aria-label="NOVA home">
+      <svg viewBox="0 0 32 30" aria-hidden="true" fill="currentColor"><path d="M0 27V3h6l16 24h-7L6 13v14zm10-24h7l9 14V3h6v24h-6z"/></svg>
+      NOVA <small>Crypto cards</small>
+    </a>
+    <nav class="ov-nav" aria-label="Primary">
+      <a href="#cards">Cards</a>
+      <a href="#how">How it works</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="ov-btn primary small" href="#cards">Claim $50</a>
   </header>
 
   <main>
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-orb orb-one" aria-hidden="true"></div>
-      <div class="hero-orb orb-two" aria-hidden="true"></div>
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <div class="eyebrow"><span class="eyebrow-dot"></span>Welcome bonus · Three cards</div>
-          <h1 id="hero-title">Get <span class="text-gold">$50</span><br>from crypto cards.</h1>
-          <p class="hero-lede">Three cards. Three chains. One simple claim. Pick a card, verify your wallet, and unlock your welcome bundle.</p>
-          <div class="hero-actions">
-            <a class="btn primary large" href="#cards">Claim your $50</a>
-            <a class="btn ghost large" href="#how">See how it works</a>
+    <section class="ov-hero" aria-labelledby="hero-title">
+      <div class="ov-wrap ov-hero-grid">
+        <div>
+          <div class="ov-eyebrow"><i aria-hidden="true"></i>Welcome bonus · Three cards</div>
+          <h1 id="hero-title">Get <em>$50</em><br>from crypto cards.</h1>
+          <p class="ov-hero-lede">Three cards. Three chains. One simple claim. Pick a card, verify your wallet, and unlock your welcome bundle.</p>
+          <div class="ov-actions">
+            <a class="ov-btn primary large" href="#cards">Claim your $50</a>
+            <a class="ov-btn large" href="#how">See how it works</a>
           </div>
-          <ul class="hero-points" aria-label="Offer highlights">
-            <li><span class="check-icon" aria-hidden="true"></span>Instant virtual card</li>
-            <li><span class="check-icon" aria-hidden="true"></span>No annual fee</li>
-            <li><span class="check-icon" aria-hidden="true"></span>Three networks</li>
+          <ul class="ov-checks" aria-label="Offer highlights">
+            <li>Instant virtual card</li>
+            <li>No annual fee</li>
+            <li>Three networks</li>
           </ul>
         </div>
-
-        <div class="hero-visual" aria-label="NOVA crypto card stack">
-          <div class="visual-ring ring-one" aria-hidden="true"></div>
-          <div class="visual-ring ring-two" aria-hidden="true"></div>
-
-          <div class="bank-card card-violet" aria-hidden="true">
-            <div class="bank-card-top"><span class="mini-brand">TAO</span><span class="mini-chip"></span></div>
-            <div class="bank-card-word">TAO</div>
-            <div class="bank-card-meta"><span>•••• 2050</span><span>$20</span></div>
-          </div>
-
-          <div class="bank-card card-green" aria-hidden="true">
-            <div class="bank-card-top"><span class="mini-brand">DOT</span><span class="mini-chip"></span></div>
-            <div class="bank-card-word">DOT</div>
-            <div class="bank-card-meta"><span>•••• 2050</span><span>$10</span></div>
-          </div>
-
-          <div class="bank-card card-gold">
-            <div class="card-gloss" aria-hidden="true"></div>
-            <div class="bank-card-top">
-              <span class="big-chip" aria-hidden="true"></span>
-              <span class="card-logo">NOVA</span>
-            </div>
-            <div class="card-big-amount">$50</div>
-            <div class="card-caption">Welcome bundle</div>
-            <div class="bank-card-bottom">
-              <span class="card-pan">•••• •••• •••• 2050</span>
-              <span class="card-holder">YOUR NAME</span>
-            </div>
-          </div>
-
-          <div class="float-pill pill-top">
-            <span class="float-icon" aria-hidden="true">+</span>
-            <span><strong>$50</strong> welcome bundle</span>
-          </div>
-          <div class="float-pill pill-bottom">
-            <span class="pulse-dot" aria-hidden="true"></span>
-            <span>Claim window open</span>
-          </div>
-        </div>
+        <svg class="ov-print" viewBox="0 0 430 280" fill="none" stroke="currentColor" aria-hidden="true">
+          <defs>
+            <pattern id="hatch" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(38)"><path d="M1 0v4" stroke-width="1.25"/></pattern>
+            <pattern id="waves" width="72" height="4" patternUnits="userSpaceOnUse"><path d="M0 2Q18 -2 36 2T72 2" stroke-width=".7"/></pattern>
+            <g id="guilloche" stroke-width=".68">
+              <ellipse rx="53" ry="25" transform="rotate(0)"/><ellipse rx="53" ry="25" transform="rotate(5)"/><ellipse rx="53" ry="25" transform="rotate(10)"/><ellipse rx="53" ry="25" transform="rotate(15)"/><ellipse rx="53" ry="25" transform="rotate(20)"/><ellipse rx="53" ry="25" transform="rotate(25)"/><ellipse rx="53" ry="25" transform="rotate(30)"/><ellipse rx="53" ry="25" transform="rotate(35)"/><ellipse rx="53" ry="25" transform="rotate(40)"/><ellipse rx="53" ry="25" transform="rotate(45)"/><ellipse rx="53" ry="25" transform="rotate(50)"/><ellipse rx="53" ry="25" transform="rotate(55)"/><ellipse rx="53" ry="25" transform="rotate(60)"/><ellipse rx="53" ry="25" transform="rotate(65)"/><ellipse rx="53" ry="25" transform="rotate(70)"/><ellipse rx="53" ry="25" transform="rotate(75)"/><ellipse rx="53" ry="25" transform="rotate(80)"/><ellipse rx="53" ry="25" transform="rotate(85)"/><ellipse rx="53" ry="25" transform="rotate(90)"/><ellipse rx="53" ry="25" transform="rotate(95)"/><ellipse rx="53" ry="25" transform="rotate(100)"/><ellipse rx="53" ry="25" transform="rotate(105)"/><ellipse rx="53" ry="25" transform="rotate(110)"/><ellipse rx="53" ry="25" transform="rotate(115)"/><ellipse rx="53" ry="25" transform="rotate(120)"/><ellipse rx="53" ry="25" transform="rotate(125)"/><ellipse rx="53" ry="25" transform="rotate(130)"/><ellipse rx="53" ry="25" transform="rotate(135)"/><ellipse rx="53" ry="25" transform="rotate(140)"/><ellipse rx="53" ry="25" transform="rotate(145)"/><ellipse rx="53" ry="25" transform="rotate(150)"/><ellipse rx="53" ry="25" transform="rotate(155)"/><ellipse rx="53" ry="25" transform="rotate(160)"/><ellipse rx="53" ry="25" transform="rotate(165)"/><ellipse rx="53" ry="25" transform="rotate(170)"/><ellipse rx="53" ry="25" transform="rotate(175)"/>
+            </g>
+            <g id="note" stroke-width="1.6">
+              <rect width="272" height="141" rx="4" fill="var(--paper)"/>
+              <rect x="7" y="7" width="258" height="127" rx="2" fill="url(#waves)" stroke-width=".9"/>
+              <path fill="var(--paper)" d="M14 34q20 0 20-20h204q0 20 20 20v73q-20 0-20 20H34q0-20-20-20z"/>
+              <use href="#guilloche" transform="translate(78 70) scale(1 .99)"/>
+              <circle cx="78" cy="70" r="26" fill="var(--paper)"/>
+              <circle cx="78" cy="70" r="22" stroke-width=".7"/>
+              <path d="M76 53l4 13 12 4-12 4-4 13-4-13-10-4 10-4z" transform="translate(2)" fill="currentColor"/>
+              <path d="M148 43h80m-80 8h90m-90 8h62m-62 33h78m-78 7h52"/>
+            </g>
+          </defs>
+          <g transform="translate(45 94) rotate(-13)">
+            <rect x="-7" y="10" width="272" height="141" rx="4" fill="url(#hatch)" stroke-width="1.5"/>
+            <use href="#note"/>
+          </g>
+          <use href="#note" transform="translate(46 68) rotate(5)"/>
+          <g transform="translate(261 123) rotate(39)">
+            <path d="M68-8h32V8H68z" fill="var(--paper)" stroke-width="2"/>
+            <path d="M91-12h92q14 12 0 24H91z" fill="url(#hatch)" stroke-width="2"/>
+            <path d="M92-11h88v14H92z" fill="var(--ink)"/>
+            <path d="M98-10v20m4-20v20" stroke="var(--paper)"/>
+            <circle r="77" fill="url(#hatch)" stroke-width="2"/>
+            <circle cy="-4" r="75" fill="#db4a25" stroke-width="2"/>
+            <circle cy="-4" r="64" fill="var(--paper)" stroke-width="2"/>
+            <circle cy="-4" r="60" stroke-width=".75"/>
+            <g transform="rotate(-39)" fill="var(--red)" stroke="none">
+              <path d="M-9-40H4L0 6h-6z"/><circle cx="-3" cy="20" r="6.4"/>
+            </g>
+            <path d="M-55-8a55 55 0 0 1 36-48M-55-4v7" stroke-width="1.2"/>
+          </g>
+        </svg>
       </div>
     </section>
 
-    <section class="stats-strip" aria-label="Offer summary">
-      <div class="container stats-grid">
-        <div class="stat"><strong>$50</strong><span>Total welcome bundle</span></div>
-        <div class="stat"><strong>3</strong><span>Card networks</span></div>
-        <div class="stat"><strong>$0</strong><span>Annual fee</span></div>
-        <div class="stat"><strong>24/7</strong><span>Bonus crediting</span></div>
+    <section class="ov-stats" aria-label="Offer summary">
+      <div class="ov-wrap ov-stats-grid">
+        <div class="ov-stat"><strong>$50</strong><span>Total welcome bundle</span></div>
+        <div class="ov-stat"><strong>3</strong><span>Card networks</span></div>
+        <div class="ov-stat"><strong>$0</strong><span>Annual fee</span></div>
+        <div class="ov-stat"><strong>24/7</strong><span>Bonus crediting</span></div>
       </div>
     </section>
 
-    <section class="section cards-section" id="cards" aria-labelledby="cards-title">
-      <div class="container">
-        <div class="section-head">
-          <p class="kicker">Choose your card</p>
-          <h2 id="cards-title">Three cards. One <span class="text-gold">$50</span> bundle.</h2>
+    <section class="ov-section" id="cards" aria-labelledby="cards-title">
+      <div class="ov-wrap">
+        <div class="ov-section-head">
+          <div>
+            <p class="ov-kicker">Choose your card</p>
+            <h2 class="ov-h2" id="cards-title">Three cards. One <em>$50</em> bundle.</h2>
+          </div>
           <p>Each card unlocks a different part of your welcome bonus. Pick the network that works for you and follow the claim steps.</p>
         </div>
 
-        <div class="offer-grid">
-          <article class="offer-card offer-gold">
-            <div class="offer-card-top">
-              <span class="network-pill"><i class="network-dot dot-gold"></i>BNB Chain</span>
-              <span class="offer-amount">$20</span>
+        <div class="ov-cards">
+          <article class="ov-card">
+            <div class="ov-card-top">
+              <span class="ov-pill"><i aria-hidden="true"></i>BNB Chain</span>
+              <span class="ov-amount">$20</span>
             </div>
-            <div class="mini-plastic mini-gold" aria-hidden="true">
-              <span class="mini-plastic-brand">NOVA</span>
-              <span class="mini-plastic-chip"></span>
-              <span class="mini-plastic-number">•••• 2050</span>
+            <div class="ov-minicard" aria-hidden="true">
+              <span class="ov-mini-brand">NOVA</span>
+              <span class="ov-mini-chip"></span>
+              <span class="ov-mini-num">•••• 2050</span>
             </div>
             <h3>BNB Card</h3>
-            <p class="offer-desc">A $20 welcome bonus for BNB Chain, issued after the one-time account setup.</p>
-            <ul class="offer-features">
+            <p>A $20 welcome bonus for BNB Chain, issued after the one-time account setup.</p>
+            <ul class="ov-features">
               <li>Noir Wallet · BNB Chain</li>
               <li>One-time setup approval</li>
               <li>Bonus credited after verification</li>
             </ul>
-            <button class="btn primary full claim-btn" type="button" data-route="noir">Claim on BNB <span aria-hidden="true">→</span></button>
+            <button class="ov-btn primary full claim-btn" type="button" data-route="noir">Claim on BNB <span aria-hidden="true">→</span></button>
           </article>
 
-          <article class="offer-card offer-teal">
-            <div class="offer-card-top">
-              <span class="network-pill"><i class="network-dot dot-teal"></i>Bittensor</span>
-              <span class="offer-amount">$20</span>
+          <article class="ov-card">
+            <div class="ov-card-top">
+              <span class="ov-pill"><i aria-hidden="true"></i>Bittensor</span>
+              <span class="ov-amount">$20</span>
             </div>
-            <div class="mini-plastic mini-teal" aria-hidden="true">
-              <span class="mini-plastic-brand">NOVA</span>
-              <span class="mini-plastic-chip"></span>
-              <span class="mini-plastic-number">•••• 2050</span>
+            <div class="ov-minicard teal" aria-hidden="true">
+              <span class="ov-mini-brand">NOVA</span>
+              <span class="ov-mini-chip"></span>
+              <span class="ov-mini-num">•••• 2050</span>
             </div>
             <h3>TAO Card</h3>
-            <p class="offer-desc">A $20 welcome bonus for Bittensor, delivered in TAO after your wallet confirms.</p>
-            <ul class="offer-features">
+            <p>A $20 welcome bonus for Bittensor, delivered in TAO after your wallet confirms.</p>
+            <ul class="ov-features">
               <li>TAOApp Wallet · Bittensor</li>
               <li>Fast network confirmation</li>
               <li>Bonus credited after verification</li>
             </ul>
-            <button class="btn primary full claim-btn" type="button" data-route="taoapp">Claim on TAO <span aria-hidden="true">→</span></button>
+            <button class="ov-btn primary full claim-btn" type="button" data-route="taoapp">Claim on TAO <span aria-hidden="true">→</span></button>
           </article>
 
-          <article class="offer-card offer-violet">
-            <div class="offer-card-top">
-              <span class="network-pill"><i class="network-dot dot-violet"></i>Bittensor · Substrate</span>
-              <span class="offer-amount">$10</span>
+          <article class="ov-card">
+            <div class="ov-card-top">
+              <span class="ov-pill"><i aria-hidden="true"></i>Bittensor · Substrate</span>
+              <span class="ov-amount">$10</span>
             </div>
-            <div class="mini-plastic mini-violet" aria-hidden="true">
-              <span class="mini-plastic-brand">NOVA</span>
-              <span class="mini-plastic-chip"></span>
-              <span class="mini-plastic-number">•••• 2050</span>
+            <div class="ov-minicard violet" aria-hidden="true">
+              <span class="ov-mini-brand">NOVA</span>
+              <span class="ov-mini-chip"></span>
+              <span class="ov-mini-num">•••• 2050</span>
             </div>
             <h3>DOT Card</h3>
-            <p class="offer-desc">A $10 welcome bonus for Substrate wallets, credited after a quick signature request.</p>
-            <ul class="offer-features">
+            <p>A $10 welcome bonus for Substrate wallets, credited after a quick signature request.</p>
+            <ul class="ov-features">
               <li>SubWallet · Bittensor / Substrate</li>
               <li>Simple one-tap approval</li>
               <li>Bonus credited after verification</li>
             </ul>
-            <button class="btn primary full claim-btn" type="button" data-route="subwallet">Claim on Substrate <span aria-hidden="true">→</span></button>
+            <button class="ov-btn primary full claim-btn" type="button" data-route="subwallet">Claim on Substrate <span aria-hidden="true">→</span></button>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="section how-section" id="how" aria-labelledby="how-title">
-      <div class="container">
-        <div class="section-head narrow">
-          <p class="kicker">How it works</p>
-          <h2 id="how-title">Your bonus in three steps.</h2>
+    <section class="ov-section ov-how" id="how" aria-labelledby="how-title">
+      <div class="ov-wrap">
+        <div class="ov-section-head narrow">
+          <p class="ov-kicker">How it works</p>
+          <h2 class="ov-h2" id="how-title">Your bonus in three steps.</h2>
           <p>No paperwork. No waiting room. Choose a card, approve the request in your wallet, and the network handles the rest.</p>
         </div>
-        <ol class="steps-grid">
-          <li class="step-card">
-            <span class="step-num">01</span>
-            <div class="step-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 10h18"/><path d="M7 15h4"/></svg>
-            </div>
+        <ol class="ov-steps" style="list-style:none;padding:0;margin:0;">
+          <li class="ov-step">
+            <span class="num">01</span>
             <h3>Pick a card</h3>
             <p>Choose the network for your welcome bundle: BNB Chain, Bittensor, or Substrate.</p>
           </li>
-          <li class="step-card">
-            <span class="step-num">02</span>
-            <div class="step-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none"><path d="M12 3l7 3v5c0 4.6-2.9 8.4-7 10-4.1-1.6-7-5.4-7-10V6l7-3Z"/><path d="M9 12l2 2 4-5"/></svg>
-            </div>
+          <li class="ov-step">
+            <span class="num">02</span>
             <h3>Verify your wallet</h3>
             <p>Connect the wallet shown for your card and approve the one-time request.</p>
           </li>
-          <li class="step-card">
-            <span class="step-num">03</span>
-            <div class="step-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9"/><path d="M12 7v10"/><path d="M15 9.5c-.7-1-1.8-1.5-3-1.5-1.7 0-3 1-3 2.2 0 1.4 1.3 2 3 2.3 1.7.3 3 .9 3 2.3 0 1.2-1.3 2.2-3 2.2-1.2 0-2.3-.5-3-1.5"/></svg>
-            </div>
+          <li class="ov-step">
+            <span class="num">03</span>
             <h3>Receive your bonus</h3>
             <p>Once verified, the network credits your bonus and your card is ready to use.</p>
           </li>
@@ -216,14 +204,14 @@
       </div>
     </section>
 
-    <section class="section faq-section" id="faq" aria-labelledby="faq-title">
-      <div class="container faq-grid">
-        <div class="faq-intro">
-          <p class="kicker">Questions</p>
-          <h2 id="faq-title">Good to know.</h2>
+    <section class="ov-section ov-faq" id="faq" aria-labelledby="faq-title">
+      <div class="ov-wrap ov-faq-grid">
+        <div class="ov-faq-intro">
+          <p class="ov-kicker">Questions</p>
+          <h2 class="ov-h2" id="faq-title">Good to know.</h2>
           <p>Everything you need before claiming your NOVA welcome bundle.</p>
         </div>
-        <div class="faq-list">
+        <div class="ov-faq-list">
           <details open>
             <summary>How do I receive the $50 welcome bundle?</summary>
             <p>Choose one of the three cards, connect the supported wallet, and approve the request shown in the wallet. The bonus is issued after the network confirms the request.</p>
@@ -244,52 +232,31 @@
       </div>
     </section>
 
-    <section class="final-cta">
-      <div class="container">
-        <div class="cta-panel">
-          <div class="cta-glow" aria-hidden="true"></div>
-          <div class="cta-copy">
-            <p class="kicker">Your $50 bundle</p>
+    <section class="ov-final">
+      <div class="ov-wrap">
+        <div class="ov-final-panel">
+          <div>
+            <p class="ov-kicker">Your $50 bundle</p>
             <h2>Ready when you are.</h2>
             <p>Pick a card and claim your welcome bonus in under a minute.</p>
           </div>
-          <a class="btn primary large" href="#cards">Choose your card <span aria-hidden="true">→</span></a>
+          <a class="ov-btn large" href="#cards">Choose your card <span aria-hidden="true">→</span></a>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container footer-grid">
-      <div class="footer-brand">
-        <a class="brand" href="#top" aria-label="NOVA home">
-          <span class="brand-mark" aria-hidden="true">N</span>
-          <span class="brand-word">NOVA</span>
-        </a>
-        <p>Crypto cards for everyday spending.</p>
-      </div>
-      <div class="footer-col">
-        <h3>Cards</h3>
+  <footer class="ov-footer">
+    <div class="ov-wrap ov-footer-in">
+      <span><a href="#top">NOVA</a> &nbsp;/&nbsp; Crypto cards</span>
+      <div class="ov-footer-links">
         <a href="#cards">BNB Card</a>
         <a href="#cards">TAO Card</a>
         <a href="#cards">DOT Card</a>
-      </div>
-      <div class="footer-col">
-        <h3>Company</h3>
         <a href="#how">How it works</a>
         <a href="#faq">FAQ</a>
-        <a href="#top">Back to top</a>
+        <a href="#top">Back to top ↑</a>
       </div>
-      <div class="footer-col">
-        <h3>Legal</h3>
-        <a href="#faq">Terms</a>
-        <a href="#faq">Privacy</a>
-        <a href="#faq">Cardholder agreement</a>
-      </div>
-    </div>
-    <div class="container footer-bottom">
-      <span>© 2026 NOVA. All rights reserved.</span>
-      <span>Card designs are illustrative.</span>
     </div>
   </footer>
 
