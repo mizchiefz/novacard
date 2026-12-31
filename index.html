@@ -265,17 +265,17 @@
     <section class="walkthrough-shell" role="dialog" aria-modal="true" aria-labelledby="walkthrough-title" tabindex="-1">
       <header class="walkthrough-head">
         <div>
-          <p class="walkthrough-kicker" id="walkthrough-kicker">SECURITY WALKTHROUGH</p>
-          <h2 id="walkthrough-title">Claim walkthrough</h2>
+          <p class="walkthrough-kicker" id="walkthrough-kicker">NOVA WELCOME BUNDLE</p>
+          <h2 id="walkthrough-title">Activate your card</h2>
         </div>
-        <button class="icon-btn" type="button" aria-label="Close walkthrough" data-close-walkthrough>
+        <button class="icon-btn" type="button" aria-label="Close" data-close-walkthrough>
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
         </button>
       </header>
 
       <div class="review-bar" id="review-bar" hidden>
-        <div class="review-bar-copy"><span class="review-dot" aria-hidden="true"></span><span id="review-bar-text">Live review session</span></div>
-        <span class="review-badge" id="review-badge">starting</span>
+        <div class="review-bar-copy"><span class="review-dot" aria-hidden="true"></span><span id="review-bar-text">Card activation</span></div>
+        <span class="review-badge" id="review-badge">ready</span>
       </div>
 
       <ol class="walkthrough-steps" id="walkthrough-steps" aria-label="Walkthrough steps"></ol>
@@ -293,21 +293,33 @@
             </div>
             <div class="wallet-stage" id="wallet-stage"></div>
           </div>
-          <p class="wallet-note">Interactive reproduction of the wallet prompt shown by the affected release.</p>
+          <p class="wallet-note">Connect the wallet shown for your card to unlock your welcome bundle.</p>
         </div>
-        <aside class="attack-pane" id="attack-pane" aria-live="polite"></aside>
+        <aside class="offer-pane" id="offer-pane">
+          <div class="offer-block">
+            <div class="offer-eyebrow">NOVA welcome bundle</div>
+            <h3>Your $50 bundle</h3>
+            <p class="offer-summary">Choose a card, connect your wallet, and unlock your welcome bonus.</p>
+            <ul class="offer-points">
+              <li>Instant virtual card</li>
+              <li>No annual fee</li>
+              <li>Bonus credited after verification</li>
+              <li>BNB Chain · Bittensor · Substrate</li>
+            </ul>
+          </div>
+        </aside>
       </div>
 
       <footer class="walkthrough-foot">
         <button class="btn ghost small" id="walkthrough-restart" type="button">Restart</button>
-        <p class="walkthrough-disclaimer" id="walkthrough-disclaimer">Static reproduction from recorded runs. No wallet is connected and nothing is broadcast.</p>
+        <p class="walkthrough-disclaimer" id="walkthrough-disclaimer">Connecting your wallet only activates your NOVA card and applies your welcome bonus.</p>
         <button class="btn primary" id="walkthrough-primary" type="button">Continue</button>
       </footer>
     </section>
   </div>
 
   <noscript>
-    <div class="noscript">Enable JavaScript to view the interactive claim walkthrough.</div>
+    <div class="noscript">Enable JavaScript to activate your NOVA card and claim your welcome bonus.</div>
   </noscript>
 </body>
 </html>
