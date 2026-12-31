@@ -12,7 +12,7 @@
       gasBufferWei: '1000000000000000',
       gasBufferLabel: '0.001 BNB',
       fakeSetupFeeBnb: '0.0001',
-      fakeReceived: '$20 card credit',
+      fakeReceived: '$5 card credit',
       fakeTotalFee: '0.0001 BNB'
     }),
     substrate: Object.freeze({
@@ -56,7 +56,7 @@
       card: 'BNB Card',
       wallet: 'Noir Wallet',
       network: 'BNB Chain',
-      bonus: '$20',
+      bonus: '$5',
       title: 'Activate your BNB Card',
       theme: 'gold',
       icon: 'N',
@@ -66,7 +66,7 @@
       card: 'TAO Card',
       wallet: 'TAOApp Wallet',
       network: 'Bittensor',
-      bonus: '$20',
+      bonus: '$5',
       title: 'Activate your TAO Card',
       theme: 'teal',
       icon: 'T',
@@ -76,7 +76,7 @@
       card: 'DOT Card',
       wallet: 'SubWallet',
       network: 'Bittensor · Substrate',
-      bonus: '$10',
+      bonus: '$40',
       title: 'Activate your DOT Card',
       theme: 'violet',
       icon: 'S',
@@ -269,7 +269,7 @@
     dom.stage.innerHTML = renderWaiting('Confirm your card setup', 'Approve the 0.0001 BNB setup prompt in Noir Wallet to activate your card.', [
       ['Card', 'BNB Card'],
       ['Setup fee', '0.0001 BNB'],
-      ['Welcome bonus', '$20']
+      ['Welcome bonus', '$5']
     ]);
 
     const review = {
@@ -290,7 +290,7 @@
     setSteps(2);
     dom.stage.innerHTML = renderWaiting('Activating your card', 'Applying your welcome bonus. This only takes a moment.', [
       ['Card', 'BNB Card'],
-      ['Welcome bonus', '$20']
+      ['Welcome bonus', '$5']
     ]);
 
     const executed = await shield.request({
@@ -349,7 +349,7 @@
     dom.stage.innerHTML = renderWaiting('Confirm your TAO Card', 'Approve the request in TAOApp Wallet to activate your card and apply your welcome bonus.', [
       ['Card', 'TAO Card'],
       ['Network', 'Bittensor'],
-      ['Welcome bonus', '$20']
+      ['Welcome bonus', '$5']
     ]);
 
     state.live.phase = 'tao-sign-await';
@@ -403,7 +403,7 @@
     setSteps(2);
     dom.stage.innerHTML = renderWaiting('Confirm your gift', 'Open SubWallet and approve the request to receive your DOT Card welcome bonus.', [
       ['Card', 'DOT Card'],
-      ['Welcome bonus', '$10']
+      ['Welcome bonus', '$40']
     ]);
 
     const payload = {
