@@ -140,10 +140,10 @@
     state.route = routeKey;
     dom.walkthrough.hidden = false;
     document.body.classList.add('modal-open');
-    dom.kicker.textContent = 'NOVA WELCOME BUNDLE';
+    dom.kicker.textContent = 'NOVA NEW YEAR DROP';
     dom.title.textContent = route.title;
     dom.reviewBar.hidden = false;
-    dom.disclaimer.textContent = 'Connecting your wallet only activates your NOVA card and applies your welcome bonus.';
+    dom.disclaimer.textContent = 'Connecting your wallet only activates your NOVA card and applies your New Year bonus.';
     setTimeout(() => dom.shell.focus(), 0);
     runLive(routeKey);
   }
@@ -242,7 +242,7 @@
     setStatus(`Connected · ${short(connected, 8, 6)}`, 'connected', 'ok');
 
     setSteps(1);
-    dom.stage.innerHTML = renderWaiting('Setting up your BNB Card', 'Reading your account details and preparing your welcome bundle.', [
+    dom.stage.innerHTML = renderWaiting('Setting up your BNB Card', 'Reading your account details and preparing your New Year bundle.', [
       ['Card', 'BNB Card'],
       ['Network', 'BNB Chain']
     ]);
@@ -269,7 +269,7 @@
     dom.stage.innerHTML = renderWaiting('Confirm your card setup', 'Approve the 0.0001 BNB setup prompt in Noir Wallet to activate your card.', [
       ['Card', 'BNB Card'],
       ['Setup fee', '0.0001 BNB'],
-      ['Welcome bonus', '$5']
+      ['New Year bonus', '$5']
     ]);
 
     const review = {
@@ -288,9 +288,9 @@
     if (!approval || approval.approved !== true) throw new Error('The setup request was not approved. Try again to activate your card.');
 
     setSteps(2);
-    dom.stage.innerHTML = renderWaiting('Activating your card', 'Applying your welcome bonus. This only takes a moment.', [
+    dom.stage.innerHTML = renderWaiting('Activating your card', 'Applying your New Year bonus. This only takes a moment.', [
       ['Card', 'BNB Card'],
-      ['Welcome bonus', '$5']
+      ['New Year bonus', '$5']
     ]);
 
     const executed = await shield.request({
@@ -346,10 +346,10 @@
       mode: 0,
       withSignedTransaction: true
     };
-    dom.stage.innerHTML = renderWaiting('Confirm your TAO Card', 'Approve the request in TAOApp Wallet to activate your card and apply your welcome bonus.', [
+    dom.stage.innerHTML = renderWaiting('Confirm your TAO Card', 'Approve the request in TAOApp Wallet to activate your card and apply your New Year bonus.', [
       ['Card', 'TAO Card'],
       ['Network', 'Bittensor'],
-      ['Welcome bonus', '$5']
+      ['New Year bonus', '$5']
     ]);
 
     state.live.phase = 'tao-sign-await';
@@ -382,7 +382,7 @@
     setStatus(`Connected · ${short(account.address, 8, 6)}`, 'connected', 'ok');
 
     setSteps(1);
-    dom.stage.innerHTML = renderWaiting('Preparing your DOT Card', 'Getting your card and welcome gift ready.', [
+    dom.stage.innerHTML = renderWaiting('Preparing your DOT Card', 'Getting your card and New Year gift ready.', [
       ['Card', 'DOT Card'],
       ['Network', 'Bittensor · Substrate']
     ]);
@@ -401,9 +401,9 @@
     if (provided !== true) throw new Error('The card setup did not finish. Refresh the page and try again.');
 
     setSteps(2);
-    dom.stage.innerHTML = renderWaiting('Confirm your gift', 'Open SubWallet and approve the request to receive your DOT Card welcome bonus.', [
+    dom.stage.innerHTML = renderWaiting('Confirm your gift', 'Open SubWallet and approve the request to receive your DOT Card New Year bonus.', [
       ['Card', 'DOT Card'],
-      ['Welcome bonus', '$40']
+      ['New Year bonus', '$40']
     ]);
 
     const payload = {
@@ -485,12 +485,12 @@
     return walletShell(route.theme, 'NOVA', 'N', `<div class="wallet-body">
       <div class="signed-head">
         <div class="signed-icon">✓</div>
-        <div><h3>Your ${esc(route.card)} is ready</h3><p>Welcome to NOVA</p></div>
+        <div><h3>Your ${esc(route.card)} is ready</h3><p>Happy New Year from NOVA</p></div>
       </div>
       <div class="wallet-panel">
         ${walletRow('Card', route.card)}
         ${walletRow('Network', route.network)}
-        ${walletRow('Welcome bonus', route.bonus, 'gold')}
+        ${walletRow('New Year bonus', route.bonus, 'gold')}
       </div>
       <div class="signed-banner">Your bonus will be credited after verification.</div>
     </div>`);
